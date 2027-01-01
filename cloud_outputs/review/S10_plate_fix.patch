@@ -1,0 +1,11 @@
+--- /tmp/PartB.before_s10.tsx	2027-01-01 14:52:18.505489728 +0000
++++ src/scenes/PartB.tsx	2027-01-01 14:53:03.877942655 +0000
+@@ -317,7 +317,7 @@
+         <div data-s10="tab" style={{ position: 'absolute', left: 70, top: 360, width: 940, height: 560, transformOrigin: '50% 50%' }}>
+           <Tablet left={0} top={0} width={940} height={560} name="s10tab">
+             <Watermark text="؟" left={700} top={250} size={300} opacity={0.06} rotate={-8} />
+-            <WordPanel words={plateW} time={time} size={62} weight={700} variant="plate" left={30} top={145} width={880} height={270} color={C.hero} goldColor={C.goldPale} gap={0.11} dim={0.42} lineStart={40.25} />
++            <WordPanel words={plateW} time={time} size={62} weight={700} variant="plate" left={30} top={145} width={880} height={270} color={C.hero} goldColor={C.goldPale} gap={0.11} dim={0.42} lineStart={40.25} nudgeX={-20} nudgeY={20} />
+           </Tablet>
+         </div>
+ 
