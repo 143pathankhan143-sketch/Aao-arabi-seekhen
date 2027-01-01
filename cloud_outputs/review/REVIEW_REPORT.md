@@ -32,7 +32,7 @@
 - All 19 hold stills re-rendered. Compared with the pre-fix set: only f0697 (S6) and f1279 (S10) changed. The other 17 are byte-identical (SHA-256).
 
 ## Open notes (not changed)
-- Other containers with vertical offsets are not in scope and are unchanged: S0 c3, S9 plate, S12 plate, S15 plate, S17 strip (check `panel_audit` output if you want them listed).
+- Possible vertical offsets on other plates (S0 c1–c3, S9 plate, S12 plate, S17 strip) came from an experimental whole-panel measure, not the official audit. They are NOT verified and are unchanged. Each needs its own measurement before any change.
 - `check_protected.py` cannot run on this Linux copy (it expects Windows paths). The laptop-file hashes are unverified.
 
 ## Stage B (not approved)
