@@ -1,0 +1,19 @@
+RESULT: PASS (0 fail)
+PASS container: size=14069681 B (13.42 MiB)
+PASS video codec: h264 profile=100 level=40
+PASS video profile High@4.0: profile=100 level=40
+PASS resolution 1080x1920: 1080x1920
+PASS pixel format yuv420p: yuv420p
+PASS color bt709: space=bt709 primaries=bt709 transfer=bt709 range=tv
+PASS frame rate 30 fps: avg=30/1 r=30/1
+PASS frame count 1898: nb_frames=1898
+PASS video duration 63.267 s: video=63.2667 s format=63.2667 s
+PASS audio codec AAC-LC: aac profile=1
+PASS audio 48 kHz stereo: 48000 Hz, 2 ch, 160202 bps
+PASS audio duration ~63.25-63.27 s: audio=63.2660 s
+PASS bitrate: video=1609900 bps overall=1779095 bps
+PASS faststart (moov before mdat): top boxes: ftyp@0, moov@32, free@70669, mdat@70677
+PASS full decode: exit=0 stderr=''
+PASS loudness ~ -14 LUFS: I=-14.3 LUFS LRA=3.1 LU TP=-3.6 dBFS
+PASS true peak <= -1 dBFS: TP=-3.6 dBFS
+PASS size <= 14.0 MiB: 13.42 MiB
