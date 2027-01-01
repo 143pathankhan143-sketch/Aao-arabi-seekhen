@@ -1,0 +1,11 @@
+--- /tmp/src_before_s6/scenes/PartB.tsx	2027-01-01 14:59:09.830068254 +0000
++++ src/scenes/PartB.tsx	2027-01-01 14:59:20.092173403 +0000
+@@ -91,7 +91,7 @@
+         <div data-s6="tab" style={{ position: 'absolute', left: 70, top: 380, width: 940, height: 540, transformOrigin: '50% 50%' }}>
+           <Tablet left={0} top={0} width={940} height={540} name="s6tab">
+             <Watermark text="؟" left={690} top={230} size={300} opacity={0.06} rotate={-8} />
+-            <WordPanel words={plateW} time={time} size={86} weight={700} variant="plate" left={80} top={130} width={780} height={270} color={C.hero} goldColor={C.goldPale} gap={0.12} dim={0.42} lineStart={20.7} />
++            <WordPanel words={plateW} time={time} size={86} weight={700} variant="plate" left={80} top={130} width={780} height={270} color={C.hero} goldColor={C.goldPale} gap={0.12} dim={0.42} lineStart={20.7} nudgeY={24} />
+           </Tablet>
+         </div>
+ 

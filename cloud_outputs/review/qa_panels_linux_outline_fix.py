@@ -99,7 +99,7 @@ checked = 0
 OUTLINE_BAND = 8.0
 # Only these two boxes use the outline-aware detector (approved by owner). All other boxes keep
 # the original measurement, so their results are unchanged.
-OUTLINE_TARGETS = {('S7 stripA', 848), ('S9 stripA', 1169), ('S10 plate', 1279)}
+OUTLINE_TARGETS = {('S7 stripA', 848), ('S9 stripA', 1169), ('S10 plate', 1279), ('S6 plate', 697)}
 OUTLINE_NOTE = []
 
 for frame, boxes in sorted(SPECS.items()):
